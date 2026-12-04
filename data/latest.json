@@ -1,5 +1,27 @@
 [
  {
+  "id": "2128854574534447282",
+  "url": "https://x.com/SchmidhuberAI/status/2128854574534447282",
+  "created_at": "2026-12-04T14:10:57.000Z",
+  "text": "Indeed. See \"Algorithmic Theories of Everything\" (2000, arXiv:quant-ph/0011122) and follow-up papers (up to 2012) on all possible simulations / computable universes: https://people.idsia.ch/~juergen/computeruniverse.html. Back then I predicted: quantum computation won't scale.",
+  "reply_to": null,
+  "quoting": "https://x.com/elonmusk/status/2128761109532287270",
+  "cases": [
+   "digital-physics"
+  ],
+  "likely_claim": false
+ },
+ {
+  "id": "2128849166939902014",
+  "url": "https://x.com/SchmidhuberAI/status/2128849166939902014",
+  "created_at": "2026-12-04T13:49:28.000Z",
+  "text": "@elonmusk @beffjezos I discussed this in \"Algorithmic Theories of Everything\" (2000) https://arxiv.org/abs/quant-ph/0011122 and follow-up papers up to 2012. See overview: https://people.idsia.ch/~juergen/computeruniverse.html Back then the prediction was: quantum computation won't scale.",
+  "reply_to": null,
+  "quoting": null,
+  "cases": [],
+  "likely_claim": false
+ },
+ {
   "id": "2127685328706081180",
   "url": "https://x.com/SchmidhuberAI/status/2127685328706081180",
   "created_at": "2026-12-01T08:44:47.000Z",
