@@ -1,5 +1,59 @@
 [
  {
+  "id": "2130358586094014917",
+  "url": "https://x.com/SchmidhuberAI/status/2130358586094014917",
+  "created_at": "2026-12-08T17:47:21.000Z",
+  "text": "First of all, Pedro's tweet is great. And indeed, in 1995, instead of using n-grams, we taught neural nets to predict and compress text [1][2]: a neural probabilistic text model.\n[1] J.  Schmidhuber and S.  Heil. Predictive coding with neural nets: Application to text compression. In  NeurIPS'1995, p 1047-1054.  \n[2] J. Schmidhuber and S. Heil.  Sequential neural text compression.  IEEE Transactions on Neural Networks,  7(1):142-146, 1996.",
+  "reply_to": null,
+  "quoting": null,
+  "cases": [
+   "language-models"
+  ],
+  "likely_claim": true
+ },
+ {
+  "id": "2129461427396047189",
+  "url": "https://x.com/SchmidhuberAI/status/2129461427396047189",
+  "created_at": "2026-12-06T06:22:22.000Z",
+  "text": "https://x.com/SchmidhuberAI/status/1765769164709371978",
+  "reply_to": "https://x.com/SchmidhuberAI/status/2129312997365485749",
+  "quoting": "https://x.com/SchmidhuberAI/status/1765769164709371978",
+  "cases": [],
+  "likely_claim": false
+ },
+ {
+  "id": "2129439761584607727",
+  "url": "https://x.com/SchmidhuberAI/status/2129439761584607727",
+  "created_at": "2026-12-06T04:56:16.000Z",
+  "text": "Hofstadter applied the ancient \"ship of Theseus\" to neurons and consciousness.",
+  "reply_to": "https://x.com/SchmidhuberAI/status/2129312997365485749",
+  "quoting": null,
+  "cases": [],
+  "likely_claim": false
+ },
+ {
+  "id": "2129312997365485749",
+  "url": "https://x.com/SchmidhuberAI/status/2129312997365485749",
+  "created_at": "2026-12-05T20:32:33.000Z",
+  "text": "Hinton keeps regurgitating ideas of others whom he does not mention. Here it’s the old \"gradual neuron replacement\" thought experiment popularized by Douglas Hofstadter (e.g., The Mind's I, 1981). Lots of additional examples in the well-known and unchallenged reports on this: https://people.idsia.ch/~juergen/ai-priority-disputes.html and https://people.idsia.ch/~juergen/physics-nobel-2024-plagiarism.html",
+  "reply_to": null,
+  "quoting": "https://x.com/LanaElys/status/2129009810301698416",
+  "cases": [
+   "nobel2024"
+  ],
+  "likely_claim": true
+ },
+ {
+  "id": "2129233869853352322",
+  "url": "https://x.com/SchmidhuberAI/status/2129233869853352322",
+  "created_at": "2026-12-05T15:18:08.000Z",
+  "text": "Does a fixed-size recurrent state imply a short memory? With NoteBank, a linear RNN handles million-token context using its original forward pass, with just 0.025% extra FLOPs. A free lunch? Almost. Plug-and-play, no extra training. https://nanboli.github.io/notebank-page",
+  "reply_to": null,
+  "quoting": null,
+  "cases": [],
+  "likely_claim": false
+ },
+ {
   "id": "2128854574534447282",
   "url": "https://x.com/SchmidhuberAI/status/2128854574534447282",
   "created_at": "2026-12-04T14:10:57.000Z",
