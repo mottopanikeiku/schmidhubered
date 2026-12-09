@@ -1,5 +1,17 @@
 [
  {
+  "id": "2130717933198569535",
+  "url": "https://x.com/SchmidhuberAI/status/2130717933198569535",
+  "created_at": "2026-12-09T17:35:16.000Z",
+  "text": "@RobertTLange It's summarized in \"Who invented deep residual learning?\" TR IDSIA-09-25, IDSIA, Sept 2025. Tweet:\n📷 https://x.com/SchmidhuberAI/status/1972300268550369631",
+  "reply_to": null,
+  "quoting": "https://x.com/SchmidhuberAI/status/1972300268550369631",
+  "cases": [
+   "resnet"
+  ],
+  "likely_claim": false
+ },
+ {
   "id": "2130358586094014917",
   "url": "https://x.com/SchmidhuberAI/status/2130358586094014917",
   "created_at": "2026-12-08T17:47:21.000Z",
