@@ -1,5 +1,50 @@
 [
  {
+  "id": "2133570949609877734",
+  "url": "https://x.com/SchmidhuberAI/status/2133570949609877734",
+  "created_at": "2026-12-17T14:32:08.000Z",
+  "text": "Did you know? 2 of the first 4 men at @GoogleDeepMind were PhD students in my AI Lab at IDSIA: the first 2 DeepMinders with publications in AI and PhDs in computer science. One was a co-founder, the other the 1st research scientist. Today, DeepMind is the core of Google.",
+  "reply_to": null,
+  "quoting": null,
+  "cases": [
+   "computers"
+  ],
+  "likely_claim": false
+ },
+ {
+  "id": "2133218487669510528",
+  "url": "https://x.com/SchmidhuberAI/status/2133218487669510528",
+  "created_at": "2026-12-16T15:11:35.000Z",
+  "text": "@kzkirie @ImanolSchlag @robert_csordas Link https://openreview.net/pdf?id=lVUGfLpNpCF",
+  "reply_to": "https://x.com/SchmidhuberAI/status/2133218214347702284",
+  "quoting": null,
+  "cases": [],
+  "likely_claim": false
+ },
+ {
+  "id": "2133218214347702284",
+  "url": "https://x.com/SchmidhuberAI/status/2133218214347702284",
+  "created_at": "2026-12-16T15:10:30.000Z",
+  "text": "5 years ago, we brought recursive self-improvement (RSI) to NeurIPS 2021 (deep RL WS). Today RSI is the hottest topic. Our self-referential weight matrix (SWRM) learns to read/write all of its own weights. Based on my SWRM of 1992. With @kzkirie @ImanolSchlag @robert_csordas",
+  "reply_to": null,
+  "quoting": null,
+  "cases": [
+   "deeprl",
+   "metalearning"
+  ],
+  "likely_claim": true
+ },
+ {
+  "id": "2132028097297883233",
+  "url": "https://x.com/SchmidhuberAI/status/2132028097297883233",
+  "created_at": "2026-12-13T08:21:24.000Z",
+  "text": "Die einzige KI, die heute gut funktioniert, ist die deduktive KI in der virtuellen Welt hinter dem Bildschirm, beispielsweise für das automatische Beweisen von Theoremen, die Zusammenfassung von Dokumenten, das Erstellen von Bildern, Programmen und Powerpoint-Folien. \n\nDas nächste große Ding wird induktive KI in der physikalischen Welt. Letztere ist jedoch viel anspruchsvoller als die Welt hinter dem Bildschirm. So ist es für deduktive KI heute recht einfach, zu lernen, wie man übermenschlich gut Schach, Go oder Videospiele spielt. Aber es gibt keinen KI-gesteuerten fußballspielenden Roboter, der mit einem kleinen Jungen mithalten kann. Es gibt keinen Roboter, der das kann, was ein Klempner kann. Das wird zwar auch kommen, aber dafür reicht die KI-Softwareforschung nicht, nein, man muss sie kombinieren mit der physikalischen Welt der Maschinen und Roboter.\n\nSeit vielen Jahren predige ich daher: Verheiratet die alten deutschen Stärken - kombiniert KI-Lernalgorithmen mit Exzellenz im Maschinenbau! Auf 10.000 KI-Software-Firmen kommen vielleicht nur 10 KI-Roboter-Firmen. Das Feld ist also noch nicht überlaufen. Es gehört noch nicht China oder Amerika. Deutschland hätte mit seinem starken Maschinenbau immer noch eine Chance, international führend zu werden.\n\nAllerdings schrieb ich dies schon vor 8 Jahren in meinem F.A.Z.-Artikel „KI ist eine Riesenchance für Deutschland\". Der Fraktionsvorsitzende der CDU/CSU-Fraktion war damals Volker Kauder. Er sagte, jeder in der Fraktion muss den Artikel lesen. Man lud mich in den Reichstag ein, wo viele berühmte deutsche Politiker (auch Ursula v.d. Leyen) sich anhörten, was ich zu dem Thema zu sagen hatte.\n\nIch schlug vor, eine kleine Zahl von Milliarden für einen Weltklasse-KI-Campus in einer attraktiven Stadt zu schaffen (vermutlich Berlin oder München), als Grundlage für weitere Investitionen. Der Vorschlag stieß auf offene Ohren, und erste Überlegungen wurden hierzu angestellt - das stand seinerzeit auch in der Presse.\n\nWenige Wochen später war Volker Kauder allerdings nicht mehr Fraktionsvorsitzender, und alles verlief im Sande: Mit dem Giesskannenprinzip wurden gerade mal ein paar 100 Millionen über deutsche Unis verteilt, und das war's. Während große Mächte inzwischen Hunderte von Milliarden in KI investieren, gibt Deutschland lieber Hunderte von Milliarden für ganz andere Dinge aus.\n\nEs spielt kaum eine Rolle, dass Europa sehr gute Studenten in der Grundlagenforschung hat, denn die besten werden einfach von US-Firmen und anderen gekauft. Zahlreiche Beispiele: die Doktoranden meines Labors. Einer von Ihnen gründete DeepMind, welches 2014 an Google verkauft wurde, bevor es ein \"Unicorn\" war (das mit einer Milliarde USD bewertet wird). Heute ist DeepMind der Kern von Google, und wohl mindestens 1000 mal mehr wert, vor allem, wenn man es mit OpenAI oder Anthropic vergleicht, die ebenfalls massiv auf unsere seit 1987 in München entwickelten KI-Techniken setzen: https://people.idsia.ch/~juergen/ai-boom-roots-munich-1991.html \n\nDeutschlands Finanzwesen ist dem amerikanischen unterlegen. Aber viele wissen gar nicht: Silicon Valley entstand nicht aus Wagniskapital, sondern aus Steuergeldern des Pentagons nach dem Sputnik-Schock, also durch Industriepolitik. Die Chinesen haben das begriffen, und in Shenzhen durch massive Industriepolitik die Werkbank der Welt geschaffen, die heute zunehmend Deutschland Konkurrenz macht. \n\nNun hoffe ich, dass zumindest die dramatisch steigenden deutschen Verteidigungsausgaben ein deutsches KI-Valley zunächst im Rüstungsbereich (und dann in anderen Bereichen) ermöglichen werden, so wie einst das Silicon Valley durch US-Steuergelder des Pentagons im Wettbewerb mit der UdSSR entstand, und so wie Israel durch sein Militär zur Startup-Nation wurde.\n\nWas kann Deutschland tun, um sich wieder aufzurappeln und eine weitere Abwanderung der Besten zu vermeiden? 2024 schrieb ich in der FAZ: Wie wäre es mit einem großen, visionären, doch realistischen nationalen Projekt, das bei Erfolg wahrhaft weltverändernde Auswirkungen hätte? Nämlich:\n\nBaut einen Allzweckroboter, der rasch lernen kann, alle von Menschen ungeliebten Arbeiten zu erledigen! Der lernt, all das zu tun, was Menschen nicht selbst tun wollen. \n\nSolche Roboter müssen durch selbsterfundene Experimente wie kleine Wissenschaftler ein Modell der Welt erlernen, und es verwenden, um erfolgreiche Aktionssequenzen zu planen. Mehr hierzu unter \"Künstliche Neugier und Kreativität seit 1990-91” https://people.idsia.ch/~juergen/artificial-curiosity-since-1990.html\n\nIn nicht allzu ferner Zukunft wird irgendwer erstmals kostengünstig derartige intelligente (aber nicht notwendigerweise superintelligente) Roboter herstellen, mit denen man reden und interagieren kann und denen man ohne große Vorkenntnisse etwas Neues beibringen kann (Ansätze hierzu gibt es bereits). \n\nEin Land mit solch versatilen Allzweckrobotern bräuchte sich um mangelnde Fachkräfte, sichere Rente und Bürgergeld keine Sorgen mehr zu machen.\n\nKI-gesteuerte Allzweckroboter wären natürlich auch extrem exportfähig, da jeder gerne solche hätte, um Tausende von unbequemen Arbeiten zu erledigen.\n\nUnd sie wären extrem skalierfähig, denn ein Roboter, der die Werkzeuge und Maschinen bedienen kann, die derzeit von Menschen bedient werden müssen, kann natürlich auch mehr von seiner eigenen Sorte bauen (und bei Bedarf reparieren): die ultimative Skalierungsmaschine für die Ära des Überflusses!\n\nDas Land, das durch eine Kombination von Privatinitiative, Universitäten, Industriepolitik und Verteidigungsanstrengungen als erstes solche Allzweckroboter hervorbringt, wird die Weltgeschichte ändern. Auf geht's!",
+  "reply_to": null,
+  "quoting": null,
+  "cases": [],
+  "likely_claim": false
+ },
+ {
   "id": "2130717933198569535",
   "url": "https://x.com/SchmidhuberAI/status/2130717933198569535",
   "created_at": "2026-12-09T17:35:16.000Z",
