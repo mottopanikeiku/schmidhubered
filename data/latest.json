@@ -1,5 +1,27 @@
 [
  {
+  "id": "2135308368717746254",
+  "url": "https://x.com/SchmidhuberAI/status/2135308368717746254",
+  "created_at": "2026-12-22T09:36:01.000Z",
+  "text": "@satyajitdas90 I didn't want to be stuck with human-designed learning algorithms, instead I wanted to build systems that meta learn better learning algorithms, and better meta learning algorithms, and better meta meta learning algorithms, recursively ...",
+  "reply_to": null,
+  "quoting": null,
+  "cases": [],
+  "likely_claim": false
+ },
+ {
+  "id": "2134929426970267900",
+  "url": "https://x.com/SchmidhuberAI/status/2134929426970267900",
+  "created_at": "2026-12-21T08:30:15.000Z",
+  "text": "Suddenly a hot topic: AI that sets itself its own goals. \n\nMy 2011 paper on \"PowerPlay\" [1] starts as follows: \"Most of computer science focuses on automatically solving given computational problems. I focus on automatically inventing or discovering problems in a way inspired by the playful behavior of animals and humans, to train a more and more general problem solver from scratch in an unsupervised fashion.\" \n\nPowerPlay not only slavishly solves human-defined problems, but continually invents on its own new goals/tasks/questions, incrementally learning to become a more and more general problem solver [1][2][3]. (The goal selection process is optimal in an asymptotic sense.)\n\nWithout the freedom to invent its own problems, AI won't become superintelligent. \n\nA challenging topic for \"alignment\" research!\n\n[1] PowerPlay: training an increasingly general problem solver by continually searching for the simplest still unsolvable problem. Frontiers in Psychology, 2013: https://frontiersin.org/articles/10.3389/fpsyg.2013.00313/full Based on http://arxiv.org/abs/1112.5309, 2011\n\n[2] First experiments with PowerPlay (with Rupesh Kumar Srivastava and Bas Steunebrink). Neural Networks, 2013: https://sciencedirect.com/science/article/pii/S0893608013000373 \n\n[3] Overview page on AIs with artificial curiosity and creativity that invent their own goals (since 1990): https://people.idsia.ch/~juergen/artificial-curiosity-since-1990.html",
+  "reply_to": null,
+  "quoting": null,
+  "cases": [
+   "gans"
+  ],
+  "likely_claim": true
+ },
+ {
   "id": "2133570949609877734",
   "url": "https://x.com/SchmidhuberAI/status/2133570949609877734",
   "created_at": "2026-12-17T14:32:08.000Z",
